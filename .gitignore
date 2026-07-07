@@ -104,3 +104,21 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+
+# Custom
+/Packages/nuget-packages/InstalledPackages*
+
+# Live2D Cubism SDK (proprietary, manually installed — see live2d.com license)
+/Assets/Live2D/
+/Assets/Live2D.meta
+
+# NuGetForUnity restored packages (installed to Assets/ instead of Packages/)
+/Assets/Packages/
+/Assets/Packages.meta
+/Assets/packages.config
+/Assets/packages.config.meta
+/Assets/csc.rsp
+/Assets/csc.rsp.meta
+/Assets/mcs.rsp
+/Assets/mcs.rsp.meta
