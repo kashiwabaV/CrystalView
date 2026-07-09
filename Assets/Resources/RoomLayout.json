@@ -1,0 +1,68 @@
+[
+  {
+    "room_id": "living_room",
+    "name": "リビング",
+    "suitable_actions": ["rest", "watch_tv", "relax"],
+    "neighbors": ["hallway"],
+    "layer": "back",
+    "hallway_x": 1
+  },
+  {
+    "room_id": "kitchen",
+    "name": "キッチン",
+    "suitable_actions": ["eat", "cook"],
+    "neighbors": ["hallway"],
+    "layer": "back",
+    "hallway_x": 3
+  },
+  {
+    "room_id": "bedroom",
+    "name": "寝室",
+    "suitable_actions": ["sleep", "nap"],
+    "neighbors": ["hallway"],
+    "layer": "front",
+    "hallway_x": 2
+  },
+  {
+    "room_id": "pc_room",
+    "name": "PC部屋",
+    "suitable_actions": ["chat", "browse", "work"],
+    "neighbors": ["hallway"],
+    "layer": "back",
+    "hallway_x": 5,
+    "chat_enabled": true
+  },
+  {
+    "room_id": "bathroom",
+    "name": "浴室/バスルーム",
+    "suitable_actions": ["bath", "shower"],
+    "neighbors": ["hallway"],
+    "layer": "front",
+    "hallway_x": 4,
+    "hygiene_recovery": true
+  },
+  {
+    "room_id": "hallway",
+    "name": "廊下",
+    "suitable_actions": [],
+    "neighbors": ["living_room", "kitchen", "bedroom", "pc_room", "bathroom", "entrance"],
+    "layer": "hallway",
+    "note": "横スクロールの主軸。各部屋はhallway_xで廊下上の扉位置を示す。固有の行動はなく移動のみに使用"
+  },
+  {
+    "room_id": "entrance",
+    "name": "玄関/外",
+    "suitable_actions": ["prepare_outing", "return_home"],
+    "neighbors": ["hallway", "town"],
+    "layer": "hallway",
+    "hallway_x": 0
+  },
+  {
+    "room_id": "town",
+    "name": "街",
+    "suitable_actions": ["shopping", "walk", "convenience_store", "outing"],
+    "neighbors": ["entrance"],
+    "layer": "outside",
+    "note": "外出先として複数のスポットを含む想定。玄関/外を経由してから遷移する"
+  }
+]
