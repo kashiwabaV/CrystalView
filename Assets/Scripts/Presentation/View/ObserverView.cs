@@ -1,15 +1,15 @@
 using CrystalView.Presentation.Presenter;
 using R3;
+using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 using VContainer;
 
 namespace CrystalView.Presentation.View
 {
     public class ObserverView : MonoBehaviour
     {
-        [SerializeField] private Text roomNameText;
-        [SerializeField] private Text actionText;
+        [SerializeField] private TextMeshProUGUI roomNameText;
+        [SerializeField] private TextMeshProUGUI actionText;
 
         [Inject]
         public void Construct(ObserverPresenter presenter)

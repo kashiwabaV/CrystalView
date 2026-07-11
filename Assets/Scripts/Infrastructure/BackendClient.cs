@@ -1,8 +1,8 @@
-using System;
-using System.Text;
 using Cysharp.Threading.Tasks;
 using NativeWebSocket;
 using R3;
+using System;
+using System.Text;
 using UnityEngine;
 
 namespace CrystalView.Infrastructure
@@ -73,6 +73,7 @@ namespace CrystalView.Infrastructure
 
         private void HandleMessage(string json)
         {
+            Debug.Log($"[Receive]{json}");
             MessageEnvelope envelope;
             try
             {
